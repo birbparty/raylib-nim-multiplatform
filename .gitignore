@@ -9,6 +9,21 @@ idle_clicker.wasm
 web/idle_clicker.data
 *.wasm
 
+# Console build artifacts
+idle_clicker.3dsx
+EBOOT.PBP
+PARAM.SFO
+idle_clicker.velf
+eboot.bin
+param.sfo
+idle_clicker.vpk
+dist_psp/
+build_3ds_romfs/
+vpk_stage/
+
+# Transient nim.cfg (written by console build scripts, must not be committed)
+nim.cfg
+
 # nimble local packages dir
 ~/.nimble/
 
