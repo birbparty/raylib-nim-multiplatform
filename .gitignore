@@ -1,3 +1,21 @@
+# Nim / nimble build outputs
 nimcache/
-nimblecache/
-htmldocs/
+*.o
+*.a
+*.so
+idle_clicker
+idle_clicker.js
+idle_clicker.wasm
+web/idle_clicker.data
+*.wasm
+
+# nimble local packages dir
+~/.nimble/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
